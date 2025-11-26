@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hsbc.mobilebanking.usersecurityintegrationplugin.sampleapp",
+      "sha256_cert_fingerprints": [
+        "71:C6:D5:77:60:FB:6A:7A:CF:FC:40:9B:48:5F:ED:04:DE:66:12:9D:D1:9C:27:44:1A:56:61:3A:0C:64:D9:45"
+      ]
+    }
+  }
+]
